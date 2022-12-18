@@ -31,6 +31,8 @@
 Между терминальными устройствами была настроена динамическая маршрутизация по протоколу ospf.
 
 Компьютеры были распределены в разные vlan сети, которым был задан разный приоритет доступа.
+https://sun9-19.userapi.com/impg/2dnLfYxWlljJWgyyVg1T_B1OnYSQUlvKXDFHnA/6Kc14XS6CTE.jpg?size=1917x1073&quality=96&sign=5b3e16f72b675a49b04168a8fab3d4f8&type=album
+https://sun9-84.userapi.com/impg/wwzpkXUnM-8n3vVeAbI692JxN99jzIhpqIQeyg/6wTlHhglLQs.jpg?size=1912x1147&quality=96&sign=a5cc291feef61e3a0a88e32f4a64cd38&type=album
 
 Была проверена работоспособность сервера с web-страницей проекта посредством отправления dns запроса с ПК1 на сервер public.
 Подготовлен [отчет](https://github.com/Qoer/wheser/wiki/Weather-team) о выполнении работы в программе Cico Packet Tracer
