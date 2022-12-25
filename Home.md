@@ -34,3 +34,7 @@
 Была проверена работоспособность сервера с web-страницей проекта посредством отправления dns запроса с ПК1 на сервер public.
 ![](https://sun9-19.userapi.com/impg/2dnLfYxWlljJWgyyVg1T_B1OnYSQUlvKXDFHnA/6Kc14XS6CTE.jpg?size=1917x1073&quality=96&sign=5b3e16f72b675a49b04168a8fab3d4f8&type=album)
 ![](https://sun9-84.userapi.com/impg/wwzpkXUnM-8n3vVeAbI692JxN99jzIhpqIQeyg/6wTlHhglLQs.jpg?size=1912x1147&quality=96&sign=a5cc291feef61e3a0a88e32f4a64cd38&type=album)
+### Экзаменационный билет №9
+Ответ на экзаменационный билет доступен по ссылке: [билет №9](https://github.com/stankin/inet-2022/wiki/exam09)
+
+Был дан ответ на второй вопрос в билете: [Разница ревизий](https://github.com/stankin/inet-2022/wiki/exam03/_compare/3f96a0b7ed6b61c69a2aace96fec79138df73b9a...ef44523b2c5349a005280b575c353060e91964ec)
