@@ -37,4 +37,4 @@
 ### Экзаменационный билет №9
 Ответ на экзаменационный билет доступен по ссылке: [билет №9](https://github.com/stankin/inet-2022/wiki/exam09)
 
-Был дан ответ на второй вопрос в билете: [Разница ревизий](https://github.com/stankin/inet-2022/wiki/exam03/_compare/3f96a0b7ed6b61c69a2aace96fec79138df73b9a...ef44523b2c5349a005280b575c353060e91964ec)
+Был дан ответ на второй вопрос в билете: [Разница ревизий](https://github.com/stankin/inet-2022/wiki/exam09/_compare/1a44f4484994351dc5ffb808522ec48e1ce4039d...6f4efaddd4c40bcfbb2a65dedb5079a24216bfca)
